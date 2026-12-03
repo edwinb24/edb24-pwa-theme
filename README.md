@@ -10,7 +10,7 @@ The live theme is the `prod` branch. Work is merged into `main` through pull req
 2. uploads the theme to the droplet as the `deployer` user, into `/home/deployer/releases/edb24-pwa-theme/`;
 3. runs `sudo /usr/local/sbin/deploy-edb24-theme`, which copies the upload into `/var/www/html/wp-content/themes/edb24-pwa-theme/` and makes `www-data` the owner.
 
-**Who merges:** Claude may approve and merge a small or medium task pull request into `main` with the `model-edwinb24` account. It does this only after a separate review finds no problem, because no automatic check runs on this repo's pull requests. The developer merges large tasks, any change to `.github/` or `.claude/settings*`, and every release pull request into `prod`.
+**Who merges:** tiny and small task pull requests go to a merging agent (Claude Opus). It merges them into `main` with the `model-edwinb24` account, or asks the developer for a review first. It did not work on the change, and it did not verify it. No automatic check runs on this repo's pull requests. The developer merges medium and large tasks, any change to `.github/` or `.claude/settings*`, and every release pull request into `prod`.
 
 The workflow never runs gulp. Build the CSS and JS locally and commit the output on your task branch.
 
